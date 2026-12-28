@@ -1,0 +1,1 @@
+import e from"json5";export function parseContentJson(t,n=!1){let r;try{r=JSON.parse(t)}catch{r=e.parse(t)}if(n&&(!r||typeof r!=`object`||Array.isArray(r)))throw Error(`Expected object root`);return r}

@@ -1,0 +1,11 @@
+{
+  "name": "gp-next-reference",
+  "version": "1.7.2",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "fflate": "0.8.3",
+    "json5": "2.2.3",
+    "semver": "7.8.6"
+  }
+}

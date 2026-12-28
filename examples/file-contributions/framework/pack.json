@@ -1,0 +1,8 @@
+{
+  "uuid": "example.file-framework",
+  "name": "File contribution framework",
+  "version": "1.0.0",
+  "packFormatVersion": 1,
+  "apiVersion": 2,
+  "js": { "entry": "scripts/main.js" }
+}

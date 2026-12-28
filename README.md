@@ -16,3 +16,11 @@ Download the version for your platform from [Releases](https://github.com/leogp4
 
 - Standard: Standard edition.
 - Lite: Lightweight edition.
+
+## GP-Next 1.7.2
+
+[gp-next/](gp-next/) contains selected modules from 1.7.2, minified one file at a time. We build the desktop client separately.
+
+For a working mod, see the [file catalog example](examples/file-contributions/). It runs under Node.js without the game.
+
+[JS Mod API v2](docs/API.md) · [TypeScript declarations](types/gp-next-api.d.ts) · [Third-party notices](THIRD_PARTY_NOTICES.md)

@@ -1,0 +1,1 @@
+import{unpackPackZip as e}from"./pack-zip.js";self.onmessage=({data:t})=>{try{let n=e(new Uint8Array(t));self.postMessage({entries:n},[...new Set(n.map(([,e])=>e.buffer))])}catch(e){self.postMessage({error:e.message||String(e)})}};

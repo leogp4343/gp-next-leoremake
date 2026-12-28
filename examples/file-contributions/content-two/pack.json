@@ -1,0 +1,7 @@
+{
+  "uuid": "example.file-content-two",
+  "name": "Second file contribution",
+  "version": "1.0.0",
+  "packFormatVersion": 1,
+  "depends": ["example.file-framework"]
+}

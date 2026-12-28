@@ -1,0 +1,1 @@
+export function createModDataRestoration({clone:e,restore:t}){let n=new WeakMap;return Object.freeze({capture(r){let i={snapshot:e(r),retired:!1},a=n.get(r)||[];a.push(i),n.set(r,a);let o=!1;return()=>{if(o)return;i.retired=!0;let e=a.length;for(;e>0&&a[e-1].retired;)e--;e<a.length&&(t(r,a[e].snapshot),a.splice(e),a.length||n.delete(r)),o=!0}}})}
